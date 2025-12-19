@@ -2,112 +2,191 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Privacy Policy — Echoo</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
   <style>
     body {
-      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-      max-width: 900px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 1000px;
       margin: 40px auto;
       padding: 0 16px;
-      line-height: 1.6;
+      line-height: 1.65;
       color: #222;
-      background-color: #fff;
+      background: #fff;
+    }
+    nav {
+      margin-bottom: 30px;
+      border-bottom: 1px solid #ccc;
+      padding-bottom: 10px;
+    }
+    nav a {
+      margin-right: 20px;
+      text-decoration: none;
+      color: #6A1B9A;
+      font-weight: 600;
     }
     h1, h2 {
       color: #4A148C;
     }
-    hr {
-      margin: 30px 0;
+    section {
+      margin-bottom: 60px;
     }
-    a {
-      color: #6A1B9A;
-      text-decoration: none;
-    }
-    a:hover {
-      text-decoration: underline;
+    small {
+      color: #666;
     }
   </style>
 </head>
 <body>
+
+<nav>
+  <a href="#ru">Политика конфиденциальности (RU)</a>
+  <a href="#en">Privacy Policy (EN)</a>
+</nav>
+
+<!-- RUSSIAN VERSION -->
+<section id="ru">
+  <h1>Политика конфиденциальности — Echoo</h1>
+  <p>
+    Обновлено: 2025<br>
+    Версия: 1.0
+  </p>
+
+  <p>
+    Контролёр данных (владелец сервиса):<br>
+    <b>Физическое лицо — Mkrtich</b><br>
+    Регистрационный номер: <b>22483224317</b><br>
+    Зарегистрированное местоположение: <b>Украина, Кропивницкий</b><br>
+    Контакт по вопросам конфиденциальности: <b>nikoghosyanmkrtich2025@gmail.com</b>
+  </p>
+
+  <p><b>Echoo предназначено только для совершеннолетних пользователей старше 18 лет.</b></p>
+
+  <h2>1. Общие принципы</h2>
+  <p>Echoo собрал минимальный набор технических данных. Мы не собираем e-mail, номера телефонов, имена или контакты пользователей.</p>
+
+  <h2>2. Учётная запись</h2>
+  <p>Аккаунт создаётся по имени пользователя и паролю. Пароль хранится только в виде криптографического хэша.</p>
+
+  <h2>3. Что мы храним</h2>
+  <ul>
+    <li>username</li>
+    <li>хэш-пароль</li>
+    <li>FCM-токен устройства</li>
+    <li>статус Premium (дата окончания)</li>
+    <li>временные session logs</li>
+  </ul>
+
+  <h2>4. Звонки и временные данные</h2>
+  <p>
+    Мы не записываем и не храним аудио/видео, список вызовов, пропущенные вызовы, сообщения.
+    Храним только временные служебные данные соединения, которые автоматически удаляются сразу после завершения сеанса.
+  </p>
+
+  <h2>5. Контакты</h2>
+  <p>Доступ к контактам возможен только вручную по запросу пользователя. Контакты отображаются локально и не передаются на сервер.</p>
+
+  <h2>6. Push-уведомления</h2>
+  <p>Используется Firebase Cloud Messaging. FCM-токен удаляется при выходе или удалении аккаунта.</p>
+
+  <h2>7. Premium и платежи</h2>
+  <p>
+    Все цифровые услуги доступны только через встроенные платежи платформ:
+    Google Play Billing и Apple In-App Purchase. Telegram используется только как поддержка.
+  </p>
+
+  <h2>8. Удаление аккаунта</h2>
+  <p>Пользователь может удалить аккаунт прямо в приложении. Все связанные данные стираются навсегда и не подлежат восстановлению.</p>
+
+  <h2>9. Безопасность</h2>
+  <p>Используется криптографическое хэширование пароля, WebRTC (DTLS+SRTP), отсутствие записи медиаданных.</p>
+
+  <h2>10. Модерация</h2>
+  <p>Пользователь может сообщить администратору о нарушениях. После проверки аккаунт может быть заблокирован и данные удалены.</p>
+
+  <h2>11. Права пользователя</h2>
+  <p>Пользователь может удалить данные, отозвать разрешения и прекратить использование приложения в любой момент.</p>
+
+  <h2>12. Сторонние сервисы</h2>
+  <p>WebRTC и Firebase не имеют доступа к содержимому звонков.</p>
+
+  <h2>13. Срок хранения данных</h2>
+  <p>Временные данные удаляются немедленно без резервного копирования.</p>
+
+  <h2>14. Контакты</h2>
+  <p>По всем вопросам: <b>nikoghosyanmkrtich2025@gmail.com</b></p>
+</section>
+
+<hr>
+
+<!-- ENGLISH VERSION -->
+<section id="en">
   <h1>Privacy Policy — Echoo</h1>
   <p>
-    <b>Echoo</b> (“we”, “our”, “us”) provides secure video and audio call services.
-    This Privacy Policy explains how Echoo handles user information and protects your privacy
-    in accordance with applicable data protection laws (including GDPR).
+    Updated: 2025<br>
+    Version: 1.0
   </p>
 
-  <h2>1. Information We Collect</h2>
+  <p>
+    Data Controller:<br>
+    <b>Individual developer – Mkrtich</b><br>
+    Registration number: <b>22483224317</b><br>
+    Registered location: <b>Ukraine, Kropyvnytskyi</b><br>
+    Privacy contact: <b>nikoghosyanmkrtich2025@gmail.com</b>
+  </p>
+
+  <p><b>Echoo is intended solely for adults aged 18 and older. Access by minors is prohibited.</b></p>
+
+  <h2>1. General Principles</h2>
+  <p>Echoo collects minimal technical information. No email, phone numbers, real names, or contacts are collected.</p>
+
+  <h2>2. Account</h2>
+  <p>Accounts are created using a user-selected username and password. Passwords are stored using secure one-way cryptographic hashing.</p>
+
+  <h2>3. Stored Data</h2>
   <ul>
-    <li><b>Email address:</b> used only for account registration and authentication.</li>
-    <li><b>Device data:</b> minimal technical information such as operating system version and app version may be used to ensure proper functionality.</li>
-    <li><b>Push notification token:</b> used only to deliver call alerts and not shared with third parties.</li>
-    <li><b>Call data:</b> video and audio calls are transmitted via encrypted peer-to-peer (WebRTC) connection. We do not store or record call content.</li>
+    <li>username</li>
+    <li>hashed password</li>
+    <li>device FCM push token</li>
+    <li>Premium expiration date</li>
+    <li>temporary call session logs</li>
   </ul>
 
-  <h2>2. How We Use Information</h2>
-  <ul>
-    <li>To allow you to log in and manage your Echoo account.</li>
-    <li>To connect and maintain video/audio calls.</li>
-    <li>To send notifications about incoming calls.</li>
-    <li>To improve app stability and performance.</li>
-  </ul>
+  <h2>4. Calls and Sessions</h2>
+  <p>No audio/video recording, call history, missed calls, messages, or contact lists are stored. Only short-lived session metadata is used and deleted immediately after the call ends.</p>
 
-  <h2>3. Data Storage</h2>
-  <ul>
-    <li>Your basic information (email, app preferences) is stored locally on your device.</li>
-    <li>No audio, video, or call history is saved on our servers.</li>
-    <li>Temporary call room data is deleted automatically after a session ends.</li>
-  </ul>
+  <h2>5. Contacts Access</h2>
+  <p>Contacts access is allowed only after a manual user request. Contacts remain local and are never uploaded.</p>
 
-  <h2>4. Permissions</h2>
-  <ul>
-    <li><b>Camera:</b> required to enable video calls.</li>
-    <li><b>Microphone:</b> required to enable audio calls.</li>
-    <li><b>Notifications:</b> used to alert you about incoming calls.</li>
-    <li><b>Internet access:</b> required to connect calls securely.</li>
-  </ul>
+  <h2>6. Push Notifications</h2>
+  <p>Firebase Cloud Messaging is used. FCM tokens are removed on logout or account deletion.</p>
 
-  <h2>5. Security</h2>
-  <p>
-    Echoo uses industry-standard encryption technologies (DTLS + SRTP via WebRTC) to protect your communication.
-    We take all reasonable steps to prevent unauthorized access or disclosure of information.
-  </p>
+  <h2>7. Premium Payments</h2>
+  <p>Premium is available exclusively through Google Play Billing and Apple In-App Purchase. Telegram is support only.</p>
 
-  <h2>6. Premium Access and Payments</h2>
-  <p>
-    Premium features can be activated through verified payment systems such as Telegram or Google Play.
-    All payment processing is handled securely by the respective platform providers.
-    Echoo does not store or process payment information.
-  </p>
+  <h2>8. Account Deletion</h2>
+  <p>Users may delete accounts directly inside the app. All associated data is permanently erased.</p>
 
-  <h2>7. Children’s Privacy</h2>
-  <p>
-    Echoo is not intended for children under the age of 13. We do not knowingly collect personal data from children.
-  </p>
+  <h2>9. Security</h2>
+  <p>Cryptographic password hashing, WebRTC DTLS+SRTP, and device-based processing are applied.</p>
 
-  <h2>8. Data Deletion</h2>
-  <p>
-    You can delete all stored data by removing the Echoo app or clearing its data in your device settings.
-    Once deleted, information cannot be recovered.
-  </p>
+  <h2>10. Moderation</h2>
+  <p>Abuse can be reported to an administrator. Accounts may be blocked and erased after review.</p>
 
-  <h2>9. Changes to This Policy</h2>
-  <p>
-    We may update this Privacy Policy from time to time. The latest version will always be available within the app
-    and on our official website.
-  </p>
+  <h2>11. User Rights</h2>
+  <p>Users may delete data, revoke permissions, and discontinue use at any time.</p>
 
-  <h2>10. Contact Us</h2>
-  <p>
-    If you have any questions or requests regarding this Privacy Policy, please contact us:
-  </p>
-  <ul>
-    <li>Email: <a href="mailto:nikoghosyanmkrtich2025@gmail.com">nikoghosyanmkrtich2025@gmail.com</a></li>
-    <li>Telegram: <a href="https://t.me/EchooSupport">@EchooSupport</a></li>
-  </ul>
+  <h2>12. Third-Party Services</h2>
+  <p>WebRTC and Firebase cannot access call content.</p>
 
-  <hr>
-  <p><small>© 2025 Echoo — Secure Video & Voice Calls. All rights reserved.</small></p>
+  <h2>13. Data Retention</h2>
+  <p>Temporary records are deleted immediately with no backups.</p>
+
+  <h2>14. Contact</h2>
+  <p>For privacy inquiries: <b>nikoghosyanmkrtich2025@gmail.com</b></p>
+</section>
+
+<hr>
+<p><small>© 2025 Echoo — Secure Audio & Video Calls. All rights reserved.</small></p>
+
 </body>
 </html>
